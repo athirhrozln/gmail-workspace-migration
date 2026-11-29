@@ -1,0 +1,19 @@
+# Secrets: never commit these
+service-account.json
+*.json
+!examples/*.json
+akaun*.csv
+staf.csv
+!examples/*.csv
+
+# Run state and outputs (contain real email addresses)
+progress.sqlite
+laporan_*.csv
+backup_tandatangan_*.csv
+laporan_tandatangan_*.csv
+pratonton_tandatangan.html
+
+# Python
+__pycache__/
+*.pyc
+.venv/

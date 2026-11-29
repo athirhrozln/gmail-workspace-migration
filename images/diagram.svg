@@ -1,0 +1,42 @@
+<svg viewBox="0 0 960 330" xmlns="http://www.w3.org/2000/svg" width="1440" height="495">
+  <rect width="960" height="330" fill="#FFFFFF"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#1B2433" stroke-width="1.8"/></marker>
+  <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#4A5568" stroke-width="1.8"/></marker></defs>
+  <style>
+    .bx{fill:#FFFFFF;stroke:#131B2A;stroke-width:1.5}
+    .ac{fill:#E0F2FE;stroke:#0369A1;stroke-width:1.8}
+    .t1{font:700 18px "Source Sans 3","Segoe UI",Arial,sans-serif;fill:#131B2A}
+    .t2{font:400 15px "Source Sans 3","Segoe UI",Arial,sans-serif;fill:#3B4656}
+    .tl{font:600 14px "Source Sans 3","Segoe UI",Arial,sans-serif;fill:#1B2433}
+    .ln{stroke:#1B2433;stroke-width:1.8;fill:none;marker-end:url(#a)}
+    .dl{stroke:#4A5568;stroke-width:1.6;stroke-dasharray:6 5;fill:none;marker-end:url(#b)}
+  </style>
+  <rect class="bx" x="12" y="44" width="210" height="100" rx="10"/>
+  <text class="t1" x="117" y="80" text-anchor="middle">Old Gmail</text>
+  <text class="t2" x="117" y="104" text-anchor="middle">personal account</text>
+  <text class="t2" x="117" y="126" text-anchor="middle">"All Mail" + labels</text>
+  <rect class="ac" x="312" y="20" width="320" height="150" rx="10"/>
+  <text class="t1" x="472" y="52" text-anchor="middle">migrate.py</text>
+  <text class="t2" x="332" y="82">Reads each email once, with its labels</text>
+  <text class="t2" x="332" y="104">Sends 8 emails in parallel</text>
+  <text class="t2" x="332" y="126">Retries automatically on Google errors</text>
+  <text class="t2" x="332" y="148">SQLite ledger: what is already done</text>
+  <rect class="bx" x="722" y="44" width="226" height="100" rx="10"/>
+  <text class="t1" x="835" y="80" text-anchor="middle">Google Workspace</text>
+  <text class="t2" x="835" y="104" text-anchor="middle">staff mailbox</text>
+  <text class="t2" x="835" y="126" text-anchor="middle">labels, stars, unread kept</text>
+  <line class="ln" x1="222" y1="94" x2="308" y2="94"/>
+  <text class="tl" x="265" y="82" text-anchor="middle">IMAP</text>
+  <line class="ln" x1="632" y1="94" x2="718" y2="94"/>
+  <text class="tl" x="675" y="82" text-anchor="middle">Gmail API</text>
+  <rect class="bx" x="312" y="236" width="320" height="80" rx="10"/>
+  <text class="t1" x="472" y="268" text-anchor="middle">Service account</text>
+  <text class="t2" x="472" y="292" text-anchor="middle">Google Cloud project, JSON key</text>
+  <rect class="bx" x="722" y="236" width="226" height="80" rx="10"/>
+  <text class="t1" x="835" y="268" text-anchor="middle">Domain-wide delegation</text>
+  <text class="t2" x="835" y="292" text-anchor="middle">3 narrow Gmail scopes</text>
+  <path class="dl" d="M472 236 L472 176"/>
+  <path class="dl" d="M835 236 L835 150"/>
+  <text class="tl" x="12" y="196">Source access:</text>
+  <text class="t2" x="12" y="218">app password (read only)</text>
+</svg>
