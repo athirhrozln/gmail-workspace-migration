@@ -12,7 +12,7 @@ Usage:
 
 staf.csv:
   email,nama,jawatan,telefon
-  test1@athirahrozlan.com,Ali Bin Abu,Accounts Officer,+60 12-345 6789
+  test1@athirahrozlan.com,Ali Bin Abu,Pegawai Akaun,+60 12-345 6789
 """
 import argparse
 import csv
