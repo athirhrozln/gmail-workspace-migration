@@ -1,18 +1,18 @@
 """
-tandatangan.py - Pasang tandatangan e-mel seragam untuk ramai staf sekali gus (T6)
+tandatangan.py - Set the same email signature for many staff at once (T6)
 
-Aliran:
-  staf.csv (nama, jawatan, telefon) --> templat HTML --> Gmail API (sendAs.patch)
-  menggunakan service account + domain-wide delegation (skop gmail.settings.basic)
+Flow:
+  staf.csv (name, job title, phone) --> HTML template --> Gmail API (sendAs.patch)
+  using a service account + domain-wide delegation (scope gmail.settings.basic)
 
-Guna:
-  python tandatangan.py staf.csv --pratonton   # buat fail pratonton HTML sahaja, TIADA perubahan
-  python tandatangan.py staf.csv               # pasang tandatangan (simpan backup dulu)
-  python tandatangan.py --pulih backup_tandatangan_YYYYMMDD_HHMM.csv   # pulihkan tandatangan lama
+Usage:
+  python tandatangan.py staf.csv --pratonton   # create an HTML preview file only, NO changes
+  python tandatangan.py staf.csv               # set signatures (saves a backup first)
+  python tandatangan.py --pulih backup_tandatangan_YYYYMMDD_HHMM.csv   # restore the old signatures
 
 staf.csv:
   email,nama,jawatan,telefon
-  test1@athirahrozlan.com,Ali Bin Abu,Pegawai Akaun,+60 12-345 6789
+  test1@athirahrozlan.com,Ali Bin Abu,Accounts Officer,+60 12-345 6789
 """
 import argparse
 import csv

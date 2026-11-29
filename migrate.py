@@ -1,25 +1,21 @@
 """
-migrate.py - Pindah emel Gmail peribadi -> Google Workspace (projek belajar)
+migrate.py - Move personal Gmail accounts to Google Workspace (learning project)
 
-Aliran:
-  Gmail lama (IMAP + app password) --> baca "All Mail" SEKALI + label setiap emel
-  --> Gmail API (service account, domain-wide delegation) --> akaun Workspace
+Flow:
+  Old Gmail (IMAP + app password) --> read "All Mail" ONCE + each email's labels
+  --> Gmail API (service account, domain-wide delegation) --> Workspace account
 
-Kelebihan berbanding IMAP import Google: setiap emel dibaca sekali sahaja
-(bukan INBOX + All Mail berasingan), label dipindah terus.
+Advantage over Google's IMAP import: each email is read only once
+(not INBOX and All Mail separately), and labels are moved directly.
 
-Guna:
-  python migrate.py akaun.csv               # migrasi penuh / sambung semula
+Usage:
+  python migrate.py akaun.csv               # full migration / resume
   python migrate.py akaun.csv --since 2025-01-01
   python migrate.py akaun.csv --workers 3
 
-Versi 28 Nov (2): ralat dipapar ringkas dengan saiz emel.
-Versi 28 Nov: emel dihantar sebagai raw base64 (betulkan ralat 'ascii' codec untuk emel
-ada emoji / huruf bukan Inggeris) + 8 emel serentak setiap akaun (lebih laju).
-
-akaun.csv (JANGAN kongsi fail ini, ada app password):
-  source_email,app_password,target_email
-  old.staff@gmail.com,xxxx xxxx xxxx xxxx,staff@yourcompany.com
+Version 28 Nov (2): errors are shown in short form with the email size.
+Version 28 Nov: emails are sent as raw base64 (fixes the 'ascii' codec error for
+emails with emoji / non-English characters) + 8 emails in parallel per account (faster).
 """
 import argparse
 import base64
